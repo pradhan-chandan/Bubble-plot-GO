@@ -18,7 +18,9 @@ The figure is saved as a 1200 DPI TIFF suitable for journal submission.
 Python version \
 Python 3.7 or higher \
 Libraries \
+```python
 pip install pandas matplotlib numpy
+```
 
 Input Files \
 The script expects 6 TSV files — one per ontology per regulation direction: \
